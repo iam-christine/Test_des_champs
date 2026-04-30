@@ -5,9 +5,8 @@ public class Personne {
     // Compteur propre à chaque objet
     public int nbLocal = 0;
 
-    // Constructeur
     public Personne() {
-        nbInstances++; // Compte les personnes
-        nbLocal++;     //Compte l'objet seulement
+        nbInstances++;
+        nbLocal++;
     }
 }
