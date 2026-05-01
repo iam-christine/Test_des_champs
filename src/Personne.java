@@ -1,9 +1,9 @@
 public class Personne {
     // Compteur partagé entre tous les objets
-    public static int nbInstances = 0;
+    public static int nbInstances;
 
     // Compteur propre à chaque objet
-    public int nbLocal = 0;
+    public int nbLocal;
 
     public Personne() {
         nbInstances++;
